@@ -1,4 +1,4 @@
-### Monday
+### Monday, 01/13/14
 
    |   |   |   |
 :-----|:---- |:------|:------
@@ -10,7 +10,7 @@
 14:00      | MKS Intro Tutorial, Python tools | Wheeler | 223/A322
 16:30      | Code Sprint, PyMKS or other suggested topic | | 223/A322
 
-### Tuesday
+### Tuesday, 01/14/14
 
     |   |   |   |
 :-----------|:-------------|:--------|:-------
