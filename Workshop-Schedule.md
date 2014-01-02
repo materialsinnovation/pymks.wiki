@@ -3,9 +3,9 @@
    |   |   |   |
 :-----|:---- |:------|:------
 9:30        | Intro       | Wheeler | 223/A322
-9:40        | MGI       | Warren | 223/A322
-10:30       | Materials Informatics and MKS overview | Fast | 223/A322
-11:30      |  Lightening talks  | Participants | 223/A322
+9:35        | MGI       | Warren | 223/A322
+10:00       | Materials Informatics and MKS overview | Fast | 223/A322
+11:00      |  Lightening talks  | Participants | 223/A322
 12:30      |  Lunch |  | 
 14:00      | MKS Intro Tutorial, Python tools | Wheeler | 223/A322
 16:30      | Code Sprint, PyMKS or other suggested topic | | 223/A322
