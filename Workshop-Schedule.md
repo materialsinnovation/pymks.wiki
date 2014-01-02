@@ -1,0 +1,22 @@
+### Monday
+
+   |   |   |   |
+:-----|:---- |:------|:------
+9:30        | Intro       | Wheeler | 223/A322
+9:40        | MGI       | Warren | 223/A322
+10:30       | Materials Informatics and MKS overview | Fast | 223/A322
+11:30      |  Lightening talks  | Participants | 223/A322
+12:30      |  Lunch |  | 
+14:00      | MKS Intro Tutorial, Python tools | Wheeler | 223/A322
+16:30      | Code Sprint, PyMKS or other suggested topic | | 223/A322
+
+### Tuesday
+
+    |   |   |   |
+:-----------|:-------------|:--------|:-------
+9:30      | Materials Informatics Overview | Kalidindi  | 222/A318
+10:30        | Spatial Statistics in Matlab       | Fast |  223/A322
+12:30     |  Lunch |   | 223/A322
+14:00      | Spatial Statistics in Matlab       | Fast |  223/A322
+15:00     | Advanced Signal Processing for Materials Informatics | Fast | 223/A322
+17:30      | Close |  | 223/A322
