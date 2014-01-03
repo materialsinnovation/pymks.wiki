@@ -20,3 +20,10 @@
 14:00      | Spatial Statistics in Matlab       | Fast |  223/A322
 15:00     | Advanced Signal Processing for Materials Informatics | Fast | 223/A322
 17:30      | Close |  | 223/A322
+
+### Lightening Talks
+
+The Plastic Deformation of the TRIP Steels - Sheng Yen Li
+
+What Constitutes Reproducible Research? - Daniel Wheeler
+
