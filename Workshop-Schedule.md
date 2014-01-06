@@ -21,7 +21,7 @@
 15:00     | Advanced Signal Processing for Materials Informatics | Fast | 223/A322
 17:30      | Close |  | 223/A322
 
-### Lightening Talks
+### Lightning Talks
 
 The Plastic Deformation of the TRIP Steels - Sheng Yen Li
 
