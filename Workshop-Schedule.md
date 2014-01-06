@@ -27,5 +27,9 @@ The Plastic Deformation of the TRIP Steels - Sheng Yen Li
 
 Segmentation of Microstructure Images - Gunay Dogan
 
+Materials Informatics of Combinatorial Data - Aaron Gilad Kusne
+
+Prospects for GitHub collaborative code development at NIST - Jonathan Guyer
+
 What Constitutes Reproducible Research? - Daniel Wheeler
 
