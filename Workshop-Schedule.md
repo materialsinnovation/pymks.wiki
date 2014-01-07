@@ -31,5 +31,7 @@ Materials Informatics of Combinatorial Data - Aaron Gilad Kusne
 
 Prospects for GitHub collaborative code development at NIST - Jonathan Guyer
 
+Workflow Tools: Why I selected IPython Notebook and IPython Cluster - Zachary Trautt
+
 What Constitutes Reproducible Research? - Daniel Wheeler
 
