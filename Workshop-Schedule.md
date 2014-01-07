@@ -33,5 +33,7 @@ Prospects for GitHub collaborative code development at NIST - Jonathan Guyer
 
 Workflow Tools: Why I selected IPython Notebook and IPython Cluster - Zachary Trautt
 
+Prospects for MKS methods in OOF - Andrew Reid
+
 What Constitutes Reproducible Research? - Daniel Wheeler
 
