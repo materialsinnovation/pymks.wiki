@@ -15,10 +15,10 @@
     |   |   |   |
 :-----------|:-------------|:--------|:-------
 9:30      | Materials Informatics Overview | Kalidindi  | 222/A318
-10:30        | Spatial Statistics in Matlab       | Fast |  223/A322
+10:30        | Spatial Statistics in Matlab I      | Fast |  223/A322
 12:30     |  Lunch |   | 223/A322
-14:00      | Spatial Statistics in Matlab       | Fast |  223/A322
-15:00     | Advanced Signal Processing for Materials Informatics | Fast | 223/A322
+14:00     | Advanced Signal Processing for Materials Informatics | Fast | 223/A322
+16:30      | Spatial Statistics in Matlab II | Fast |  223/A322
 17:30      | Close |  | 223/A322
 
 ### Lightning Talks
