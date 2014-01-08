@@ -14,7 +14,7 @@
 
     |   |   |   |
 :-----------|:-------------|:--------|:-------
-9:30      | [Microstructure Informatics ...](.#surya-kalidindi-talk) | Kalidindi  | 222/A318
+9:30      | [Microstructure Informatics ...](Workshop-Schedule#surya-kalidindi-talk) | Kalidindi  | 222/A318
 10:30        | Spatial Statistics in Matlab I      | Fast |  223/A322
 12:30     |  Lunch |   | 223/A322
 14:00     | Advanced Signal Processing for Materials Informatics | Fast | 223/A322
