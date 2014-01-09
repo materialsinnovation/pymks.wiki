@@ -35,6 +35,8 @@ Workflow Tools: Why I selected IPython Notebook and IPython Cluster - Zachary Tr
 
 Prospects for MKS methods in OOF - Andrew Reid
 
+Crystal Plasticity Finite Element Analysis - Li Ma
+
 What Constitutes Reproducible Research? - Daniel Wheeler
 
 ### Surya Kalidindi Talk
